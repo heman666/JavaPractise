@@ -1,0 +1,37 @@
+package Arrays.RotateArray.LeftRotate;
+
+import java.util.Arrays;
+
+public class Optimal {
+    public static void main(String[] args) {
+        int[] arr = new int[]{1,2,3,4,5};
+
+        int k = 8;
+
+        leftRotate(arr,k);
+    }
+
+    public static void leftRotate(int[] nums, int k) {
+        if(nums.length <= 1) return;
+
+        k = k % nums.length;
+        int n = nums.length;
+
+        reverse(nums, 0, k-1);
+        reverse(nums, k, n-1 );
+        reverse(nums, 0 , n-1);
+
+        System.out.println(Arrays.toString(nums));
+
+    }
+
+    public static void reverse(int[]arr, int l, int r){
+        while(l < r){
+            int temp = arr[l];
+            arr[l] = arr[r];
+            arr[r] = temp;
+            l++;
+            r--;
+        }
+    }
+}

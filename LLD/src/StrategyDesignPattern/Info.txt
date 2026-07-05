@@ -1,0 +1,11 @@
+So here in this particular example, we are trying to implement Strategy Pattern and show the importance of this design pattern
+The example we will be trying to solve is
+
+The Scenario: The "If/Else" Hell
+Imagine you are building the CheckoutService for an online store. Marketing keeps coming up with new ways to discount items:
+
+Regular: No discount.
+
+Black Friday: Flat 50% off.
+
+Prime Member: 10% off always.

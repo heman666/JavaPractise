@@ -1,0 +1,6 @@
+So here in this particular example, we are trying to implement Observer Pattern and show the importance of this design pattern
+The example we will be trying to solve is
+
+The Scenario: Keep updated about something that changed. It's similar to subscribing to an event and when there is an updated, then all the subscribed entities are informed.
+
+Imagine you are building the Wishlist service for an online store. So when any product is mot available at the moment and later when it is available, then the user needs to be updated.

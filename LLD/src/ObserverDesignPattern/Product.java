@@ -1,0 +1,29 @@
+package ObserverDesignPattern;
+
+public class Product {
+    private int id;
+    private String name;
+    private int quantity;
+
+    public Product(int id, String name) {
+        this.id = id;
+        this.name = name;
+        this.quantity = 0;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public String getName() {
+        return name;
+    }
+}
